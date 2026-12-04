@@ -51,7 +51,10 @@
     "保留收割判定.zjs",
     "步骤耗时汇总.zjs",
     "启动来源汇总.zjs",
-    "农场云下载_一键网络修复.zjs"
+    "农场云下载_一键网络修复.zjs",
+    "农场特殊功能.zjs",
+    "总控多功能版_142快速选区.zjs",
+    "对战55.zjs"
   ],
   "ignoredExtraZjs": true,
   "autoDiscovery": "best-effort-with-manual-registration"
