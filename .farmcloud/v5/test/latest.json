@@ -1,21 +1,19 @@
 {
   "schema": 5,
   "syncSchema": 60,
-  "id": "TV20261206-201719",
-  "versionId": "TV20261206-201719",
-  "parentVersionId": "TV20261205-203844",
-  "publishedAt": "2026-12-06 20:17:19",
-  "displayTime": "12-06 20:17",
-  "displayName": "12-06 20:17｜测试｜英雄",
+  "id": "TV20261207-073235",
+  "versionId": "TV20261207-073235",
+  "parentVersionId": "TV20261206-201719",
+  "publishedAt": "2026-12-07 07:32:35",
+  "displayTime": "12-07 07:32",
+  "displayName": "12-07 07:32｜测试｜广告",
   "note": "",
   "fileCount": 52,
-  "changedCount": 5,
+  "changedCount": 3,
   "changedFiles": [
-    "总控.zjs",
-    "选择英雄植物.zjs",
+    "关广告.zjs",
     "保留收割.zjs",
-    "保留变异植物识别.zjs",
-    "保留收割判定.zjs"
+    "保留变异植物识别.zjs"
   ],
   "removedLegacyFiles": [],
   "managedFiles": [
@@ -72,8 +70,8 @@
     "总控多功能版_142快速选区.zjs",
     "对战55.zjs"
   ],
-  "tagName": "farm-v5-test-V20261206-201719",
-  "snapshotSha": "farm-v5-test-V20261206-201719",
+  "tagName": "farm-v5-test-V20261207-073235",
+  "snapshotSha": "farm-v5-test-V20261207-073235",
   "mode": "atomic-tag",
   "channel": "test",
   "stableBaseVersionId": "V20261204-160548",
