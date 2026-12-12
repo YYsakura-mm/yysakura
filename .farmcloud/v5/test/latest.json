@@ -1,19 +1,17 @@
 {
   "schema": 5,
   "syncSchema": 60,
-  "id": "TV20261212-181953",
-  "versionId": "TV20261212-181953",
-  "parentVersionId": "TV20261212-110003",
-  "publishedAt": "2026-12-12 18:19:53",
-  "displayTime": "12-12 18:19",
-  "displayName": "12-12 18:19｜测试｜改名",
+  "id": "TV20261212-191633",
+  "versionId": "TV20261212-191633",
+  "parentVersionId": "TV20261212-181953",
+  "publishedAt": "2026-12-12 19:16:33",
+  "displayTime": "12-12 19:16",
+  "displayName": "12-12 19:16｜测试｜卖菜",
   "note": "",
   "fileCount": 52,
-  "changedCount": 3,
+  "changedCount": 1,
   "changedFiles": [
-    "总控.zjs",
-    "查看状态.zjs",
-    "总控多功能版.zjs"
+    "农场特殊功能.zjs"
   ],
   "removedLegacyFiles": [],
   "managedFiles": [
@@ -70,8 +68,8 @@
     "总控多功能版_142快速选区.zjs",
     "对战55.zjs"
   ],
-  "tagName": "farm-v5-test-V20261212-181953",
-  "snapshotSha": "farm-v5-test-V20261212-181953",
+  "tagName": "farm-v5-test-V20261212-191633",
+  "snapshotSha": "farm-v5-test-V20261212-191633",
   "mode": "atomic-tag",
   "channel": "test",
   "stableBaseVersionId": "V20261204-160548",
