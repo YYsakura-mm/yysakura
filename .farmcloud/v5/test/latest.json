@@ -1,19 +1,21 @@
 {
   "schema": 5,
   "syncSchema": 60,
-  "id": "TV20261212-233915",
-  "versionId": "TV20261212-233915",
-  "parentVersionId": "TV20261212-191633",
-  "publishedAt": "2026-12-12 23:39:15",
-  "displayTime": "12-12 23:39",
-  "displayName": "12-12 23:39｜测试｜勾选",
+  "id": "TV20261214-194253",
+  "versionId": "TV20261214-194253",
+  "parentVersionId": "TV20261212-233915",
+  "publishedAt": "2026-12-14 19:42:53",
+  "displayTime": "12-14 19:42",
+  "displayName": "12-14 19:42｜测试｜梨子",
   "note": "",
   "fileCount": 52,
-  "changedCount": 3,
+  "changedCount": 5,
   "changedFiles": [
     "总控.zjs",
     "查看状态.zjs",
-    "总控多功能版.zjs"
+    "浇水领奖.zjs",
+    "选择英雄植物.zjs",
+    "总控多功能版_142快速选区.zjs"
   ],
   "removedLegacyFiles": [],
   "managedFiles": [
@@ -70,8 +72,8 @@
     "总控多功能版_142快速选区.zjs",
     "对战55.zjs"
   ],
-  "tagName": "farm-v5-test-V20261212-233915",
-  "snapshotSha": "farm-v5-test-V20261212-233915",
+  "tagName": "farm-v5-test-V20261214-194253",
+  "snapshotSha": "farm-v5-test-V20261214-194253",
   "mode": "atomic-tag",
   "channel": "test",
   "stableBaseVersionId": "V20261204-160548",
