@@ -1,17 +1,17 @@
 {
   "schema": 5,
   "syncSchema": 60,
-  "id": "TV20261219-155318",
-  "versionId": "TV20261219-155318",
-  "parentVersionId": "TV20261219-082016",
-  "publishedAt": "2026-12-19 15:53:18",
-  "displayTime": "12-19 15:53",
-  "displayName": "12-19 15:53｜测试｜牛牛果",
+  "id": "TV20261219-161145",
+  "versionId": "TV20261219-161145",
+  "parentVersionId": "TV20261219-155318",
+  "publishedAt": "2026-12-19 16:11:45",
+  "displayTime": "12-19 16:11",
+  "displayName": "12-19 16:11｜测试｜55牛油果",
   "note": "",
   "fileCount": 52,
   "changedCount": 1,
   "changedFiles": [
-    "换经济作物.zjs"
+    "55.zjs"
   ],
   "removedLegacyFiles": [],
   "managedFiles": [
@@ -68,8 +68,8 @@
     "总控多功能版_142快速选区.zjs",
     "对战55.zjs"
   ],
-  "tagName": "farm-v5-test-V20261219-155318",
-  "snapshotSha": "farm-v5-test-V20261219-155318",
+  "tagName": "farm-v5-test-V20261219-161145",
+  "snapshotSha": "farm-v5-test-V20261219-161145",
   "mode": "atomic-tag",
   "channel": "test",
   "stableBaseVersionId": "V20261204-160548",
