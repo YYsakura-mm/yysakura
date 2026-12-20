@@ -1,15 +1,15 @@
 {
   "schema": 5,
   "syncSchema": 60,
-  "id": "TV20261219-230419",
-  "versionId": "TV20261219-230419",
+  "id": "TV20261220-233454",
+  "versionId": "TV20261220-233454",
   "parentVersionId": "V20261204-160548",
-  "publishedAt": "2026-12-19 23:04:19",
-  "displayTime": "12-19 23:04",
-  "displayName": "12-19 23:04｜测试｜测试",
+  "publishedAt": "2026-12-20 23:34:54",
+  "displayTime": "12-20 23:34",
+  "displayName": "12-20 23:34｜测试｜11",
   "note": "",
-  "fileCount": 52,
-  "changedCount": 33,
+  "fileCount": 54,
+  "changedCount": 35,
   "changedFiles": [
     "1v1.zjs",
     "55.zjs",
@@ -43,7 +43,9 @@
     "保留变异植物识别.zjs",
     "保留收割判定.zjs",
     "农场特殊功能.zjs",
-    "总控多功能版_142快速选区.zjs"
+    "总控多功能版_142快速选区.zjs",
+    "售卖.zjs",
+    "卡死保护.zjs"
   ],
   "removedLegacyFiles": [],
   "managedFiles": [
@@ -98,10 +100,12 @@
     "农场云下载_一键网络修复.zjs",
     "农场特殊功能.zjs",
     "总控多功能版_142快速选区.zjs",
-    "对战55.zjs"
+    "对战55.zjs",
+    "售卖.zjs",
+    "卡死保护.zjs"
   ],
-  "tagName": "farm-v5-test-V20261219-230419",
-  "snapshotSha": "farm-v5-test-V20261219-230419",
+  "tagName": "farm-v5-test-V20261220-233454",
+  "snapshotSha": "farm-v5-test-V20261220-233454",
   "mode": "atomic-tag",
   "channel": "test",
   "stableBaseVersionId": "V20261204-160548",
